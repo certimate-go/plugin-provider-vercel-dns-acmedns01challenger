@@ -1,4 +1,11 @@
 {
   "plugin.vercel-dns.name": "Vercel",
-  "plugin.vercel-dns.description": "ACME DNS-01 via Vercel."
+  "plugin.vercel-dns.description": "ACME DNS-01 via Vercel.",
+  "plugin.vercel-dns.access.name": "Vercel",
+  "plugin.vercel-dns.access.apiAccessToken.label": "Vercel API access token",
+  "plugin.vercel-dns.access.apiAccessToken.placeholder": "Please enter Vercel API access token",
+  "plugin.vercel-dns.access.apiAccessToken.tooltip": "For more information, see <a href=\"https://vercel.com/guides/how-do-i-use-a-vercel-api-access-token\" target=\"_blank\">https://vercel.com/guides/how-do-i-use-a-vercel-api-access-token</a>",
+  "plugin.vercel-dns.access.teamId.label": "Vercel team ID (Optional)",
+  "plugin.vercel-dns.access.teamId.placeholder": "Please enter Vercel team ID",
+  "plugin.vercel-dns.access.teamId.tooltip": "For more information, see <a href=\"https://vercel.com/docs/accounts#find-your-team-id\" target=\"_blank\">https://vercel.com/docs/accounts#find-your-team-id</a>"
 }
