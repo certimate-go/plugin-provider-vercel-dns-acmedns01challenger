@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "vercel",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiAccessToken",
+        "valueType": "secret",
+        "labelKey": "plugin.vercel-dns.access.apiAccessToken.label",
+        "placeholderKey": "plugin.vercel-dns.access.apiAccessToken.placeholder",
+        "tooltipKey": "plugin.vercel-dns.access.apiAccessToken.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "teamId",
+        "valueType": "text",
+        "labelKey": "plugin.vercel-dns.access.teamId.label",
+        "placeholderKey": "plugin.vercel-dns.access.teamId.placeholder",
+        "tooltipKey": "plugin.vercel-dns.access.teamId.tooltip",
+        "tooltipHtml": true,
+        "allowClear": true
+      }
+    ]
+  }
+}
